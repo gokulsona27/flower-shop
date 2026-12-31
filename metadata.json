@@ -1,0 +1,6 @@
+{
+  "name": "Vervain",
+  "description": "Seasonal floral studio and flower shop offering hand-tied bouquets, architectural centerpieces, dried botanicals, and local delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
